@@ -332,14 +332,54 @@ body {
     font-weight: 700;
 }
 
+.tuition-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.35rem;
+}
+
 .offer-pill {
     background-color: var(--mauve-5);
     color: #ffffff;
-    padding: 0.34rem 1.3rem;
+    padding: 0.38rem 1.35rem;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 900;
+    box-shadow: 0 4px 12px rgba(150, 90, 110, 0.2);
+}
+
+.limited-note {
+    background-color: var(--mauve-2);
+    color: var(--mauve-5);
+    border: 1.5px solid var(--mauve-4);
+    padding: 0.36rem 1.2rem;
     border-radius: 999px;
     font-size: 0.84rem;
+    font-weight: 900;
+}
+
+.price-period {
+    font-size: 0.8rem;
     font-weight: 800;
-    margin-bottom: 1.35rem;
+    color: var(--mauve-5);
+    background-color: var(--mauve-1);
+    border: 1px solid var(--mauve-3);
+    padding: 0.16rem 0.7rem;
+    border-radius: 999px;
+}
+
+.card-badge-offer {
+    background-color: var(--mauve-2);
+    color: var(--mauve-5);
+    border: 1px solid var(--mauve-4);
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 900;
+    width: 100%;
 }
 
 .cards-grid {
