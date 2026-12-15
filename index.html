@@ -6,177 +6,199 @@
     <title>مدرسة العلم تاج التميز | بوابة القبول والتسجيل</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="girly-header">
+    <header class="site-header">
         <div class="header-wrap">
-            <div class="brand-title">👑 مدرسة العلم تاج التميز 🎀</div>
+            <div class="brand-area">
+                <div class="brand-logo-box">
+                    <img src="شعار-المدرسه.jpeg" alt="مدرسة العلم تاج التميز" class="brand-logo-img">
+                </div>
+                <span class="brand-title" data-ar="مدرسة العلم تاج التميز" data-en="Al-Ilm Crown of Excellence School">مدرسة العلم تاج التميز</span>
+            </div>
+
             <nav class="nav-bar">
-                <a href="#hero">الرئيسية</a>
-                <a href="#about">عن المدرسة</a>
-                <a href="#tuition">الرسوم</a>
-                <a href="#location">الموقع</a>
-                <a href="#contact">التواصل</a>
+                <a href="#hero" class="active" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="#about" data-ar="عن المدرسة" data-en="About">عن المدرسة</a>
+                <a href="#tuition" data-ar="الرسوم" data-en="Tuition">الرسوم</a>
+                <a href="#location" data-ar="الموقع" data-en="Location">الموقع</a>
+                <a href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
             </nav>
+
+            <div class="controls-bar">
+                <button id="lang-toggle" class="control-btn" type="button">🌐 English</button>
+                <button id="theme-toggle" class="control-btn" type="button">🌙 الوضع الليلي</button>
+            </div>
         </div>
     </header>
 
-    <section id="hero" class="hero-bg-section">
-        <video class="bg-video" autoplay muted loop playsinline>
-            <source src="school.mp4" type="video/mp4">
-        </video>
-        <div class="soft-tint"></div>
-        <div class="section-flowers" aria-hidden="true">
-            <span class="flower pos-1">🌸</span>
-            <span class="flower pos-2">🌺</span>
-            <span class="flower pos-3">🌷</span>
-            <span class="flower pos-4">💮</span>
-        </div>
-        <div class="hero-box">
-            <span class="girly-badge">🎀 بشرى سارة • افتتاح المدرسة الترم هذا ✨</span>
-            <h1>مدرسة العلم تاج التميز</h1>
-            <p class="hero-desc">مدرستنا ترحب بكم 🌸 ابدأ مستقبلك معنا بكل تميز</p>
-            <div class="hero-btns">
-                <a href="#tuition" class="btn btn-rose">✨ الرسوم الدراسية</a>
-                <a href="#contact" class="btn btn-soft">🎀 التواصل والتسجيل</a>
+    <section id="hero" class="hero-wrapper">
+        <div class="hero-card-frame">
+            <div class="hero-content-side">
+                <span class="top-badge" data-ar="✨ بشرى سارة • افتتاح مدرسة العلم تاج التميز" data-en="✨ Grand Opening • Al-Ilm Crown of Excellence School">✨ بشرى سارة • افتتاح مدرسة العلم تاج التميز</span>
+                <h1 data-ar="نرسم معاً طريق النجاح" data-en="Shaping the Path to Success Together">نرسم معاً طريق النجاح</h1>
+                <p class="hero-sub" data-ar="في مدرسة العلم تاج التميز لبناتنا • ابدأ مستقبلك معنا بكل تميز" data-en="At Al-Ilm Crown of Excellence School • Start Your Future With Excellence">في مدرسة العلم تاج التميز لبناتنا • ابدأ مستقبلك معنا بكل تميز</p>
+                <div class="admission-pill" data-ar="📌 التسجيل من الآن ونتائج القبول الترم الثاني" data-en="📌 Registration Open Now • Term Two Admission Results">📌 التسجيل من الآن ونتائج القبول الترم الثاني</div>
+                <div class="hero-btns">
+                    <a href="#tuition" class="btn btn-mauve" data-ar="💳 الرسوم الدراسية" data-en="💳 Tuition Fees">💳 الرسوم الدراسية</a>
+                    <a href="#contact" class="btn btn-outline" data-ar="📲 التواصل والتسجيل" data-en="📲 Contact & Register">📲 التواصل والتسجيل</a>
+                </div>
+            </div>
+
+            <div class="hero-media-side">
+                <video class="hero-video" autoplay muted loop playsinline>
+                    <source src="school.mp4" type="video/mp4">
+                </video>
+                <svg class="media-wave" viewBox="0 0 600 110" preserveAspectRatio="none">
+                    <path d="M0,45 C180,105 380,5 600,60 L600,110 L0,110 Z" fill="var(--mauve-2)"/>
+                    <path d="M0,70 C210,115 410,35 600,82 L600,110 L0,110 Z" fill="var(--mauve-1)"/>
+                </svg>
             </div>
         </div>
     </section>
 
-    <section id="about" class="page-section pink-tint-section">
-        <div class="section-flowers" aria-hidden="true">
-            <span class="flower pos-1">🌷</span>
-            <span class="flower pos-2">🌸</span>
-            <span class="flower pos-3">🌺</span>
-            <span class="flower pos-4">💮</span>
-            <span class="flower pos-5">🌸</span>
-        </div>
+    <section id="about" class="page-section section-soft">
         <div class="sec-inner">
-            <span class="sec-kicker">🌸 مرحباً بكم يا حلوات 🌸</span>
-            <h2>عن المدرسة</h2>
-            <p class="sec-desc">
-                يسر <strong>مدرسة العلم تاج التميز</strong> استقبال طالباتها الترم هذا في بيئة تعليمية وتربوية مبهجة وآمنة تجمع بين الجودة الأكاديمية والاهتمام ببناء شخصية كل طالبة.
+            <span class="sec-kicker" data-ar="🌟 بمناسبة الافتتاح • أسعارنا مميزة" data-en="🌟 Grand Opening • Special Rates">🌟 بمناسبة الافتتاح • أسعارنا مميزة</span>
+            <h2 data-ar="🏫 عن المدرسة والقبول" data-en="🏫 About & Admissions">🏫 عن المدرسة والقبول</h2>
+            <p class="sec-desc" data-ar="التسجيل من الآن ونتائج القبول الترم الثاني ضمن بيئة تعليمية راقية تجمع بين الهدوء والتميز." data-en="Registration is open now with admission results in Term Two in a refined educational environment.">
+                التسجيل من الآن ونتائج القبول الترم الثاني ضمن بيئة تعليمية راقية تجمع بين الهدوء والتميز.
             </p>
+            <div class="offer-pill" data-ar="🎁 عروض خاصة لأول خمسين طالبة" data-en="🎁 Special Offers for First 50 Students">🎁 عروض خاصة لأول خمسين طالبة</div>
             <div class="cards-grid">
-                <div class="girly-card">
+                <div class="info-card">
+                    <div class="card-icon">📝</div>
+                    <h3 data-ar="التسجيل من الآن" data-en="Open Now">التسجيل من الآن</h3>
+                    <p data-ar="استقبال طلبات التسجيل متاح من الآن." data-en="Registration applications are open now.">استقبال طلبات التسجيل متاح من الآن.</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">📅</div>
+                    <h3 data-ar="نتائج القبول الترم الثاني" data-en="Term Two Results">نتائج القبول الترم الثاني</h3>
+                    <p data-ar="إعلان نتائج القبول في الترم الثاني." data-en="Admission results announced in Term Two.">إعلان نتائج القبول في الترم الثاني.</p>
+                </div>
+                <div class="info-card">
                     <div class="card-icon">🎓</div>
-                    <h3>مراحل دراسية متكاملة</h3>
-                    <p>تعليم متدرج وشامل للمراحل الابتدائية والمتوسطة والثانوية.</p>
-                </div>
-                <div class="girly-card">
-                    <div class="card-icon">🎀</div>
-                    <h3>أسعار افتتاحية مميزة</h3>
-                    <p>باقات دراسية مخفضة ومناسبة بمناسبة الافتتاح الجديد.</p>
-                </div>
-                <div class="girly-card">
-                    <div class="card-icon">✨</div>
-                    <h3>بيئة محفزة للطالبات</h3>
-                    <p>اهتمام أكاديمي وتربوي يصنع التميز والإبداع في كل مرحلة.</p>
+                    <h3 data-ar="مراحل متكاملة" data-en="All Stages">مراحل متكاملة</h3>
+                    <p data-ar="ابتدائي ومتوسط وثانوي بأسعار افتتاحية." data-en="Elementary, middle, and high school rates.">ابتدائي ومتوسط وثانوي بأسعار افتتاحية.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="tuition" class="page-section white-section">
-        <div class="section-flowers" aria-hidden="true">
-            <span class="flower pos-1">🌺</span>
-            <span class="flower pos-2">🌷</span>
-            <span class="flower pos-3">🌸</span>
-            <span class="flower pos-4">💮</span>
-            <span class="flower pos-6">🌷</span>
-        </div>
+    <section id="tuition" class="page-section section-base">
         <div class="sec-inner">
-            <span class="sec-kicker">✨ بمناسبة الافتتاح • أسعارنا مميزة 🎀</span>
-            <h2>الرسوم الدراسية</h2>
+            <span class="sec-kicker" data-ar="🌟 بمناسبة الافتتاح • أسعارنا مميزة" data-en="🌟 Grand Opening • Special Prices">🌟 بمناسبة الافتتاح • أسعارنا مميزة</span>
+            <h2 data-ar="💳 الرسوم الدراسية" data-en="💳 Tuition Fees">💳 الرسوم الدراسية</h2>
             <div class="cards-grid">
-                <div class="girly-card price-card">
-                    <span class="stage-pill">🌸 المرحلة التأسيسية</span>
-                    <h3>الابتدائي</h3>
-                    <div class="amount">4,000 <span>ريال</span></div>
+                <div class="info-card price-card">
+                    <span class="stage-tag" data-ar="🌱 المرحلة التأسيسية" data-en="🌱 Elementary">🌱 المرحلة التأسيسية</span>
+                    <h3 data-ar="الابتدائية" data-en="Elementary">الابتدائية</h3>
+                    <div class="amount">2,500 <span data-ar="ريال" data-en="SAR">ريال</span></div>
                     <ul class="perk-list">
-                        <li>تأسيس أكاديمي وتربوي متقن</li>
-                        <li>أنشطة وتنمية مهارات للطالبة</li>
-                        <li>متابعة مستمرة وتواصل دائم</li>
+                        <li data-ar="📘 تأسيس أكاديمي وتربوي متكامل" data-en="📘 Complete academic foundation">📘 تأسيس أكاديمي وتربوي متكامل</li>
+                        <li data-ar="🤝 متابعة مستمرة وتواصل دائم" data-en="🤝 Continuous progress follow-up">🤝 متابعة مستمرة وتواصل دائم</li>
                     </ul>
-                    <a href="#contact" class="btn btn-rose">سجلي الآن ✨</a>
+                    <a href="#contact" class="btn btn-mauve full-btn" data-ar="✍️ سجلي الآن" data-en="✍️ Register Now">✍️ سجلي الآن</a>
                 </div>
 
-                <div class="girly-card price-card popular">
-                    <span class="stage-pill gold-pill">👑 المرحلة الإعدادية</span>
-                    <h3>المتوسط</h3>
-                    <div class="amount">6,000 <span>ريال</span></div>
+                <div class="info-card price-card featured">
+                    <span class="stage-tag tag-dark" data-ar="🌿 المرحلة الإعدادية" data-en="🌿 Middle School">🌿 المرحلة الإعدادية</span>
+                    <h3 data-ar="المتوسط" data-en="Middle School">المتوسط</h3>
+                    <div class="amount">3,500 <span data-ar="ريال" data-en="SAR">ريال</span></div>
                     <ul class="perk-list">
-                        <li>تطوير مهارات التفكير والتحليل</li>
-                        <li>برامج إثرائية وعلمية حديثة</li>
-                        <li>بيئة تعليمية داعمة ومحفزة</li>
+                        <li data-ar="💡 تطوير مهارات التفكير والتحليل" data-en="💡 Analytical thinking skills">💡 تطوير مهارات التفكير والتحليل</li>
+                        <li data-ar="🌸 بيئة تعليمية داعمة ومحفزة" data-en="🌸 Supportive learning environment">🌸 بيئة تعليمية داعمة ومحفزة</li>
                     </ul>
-                    <a href="#contact" class="btn btn-rose">سجلي الآن ✨</a>
+                    <a href="#contact" class="btn btn-mauve full-btn" data-ar="✍️ سجلي الآن" data-en="✍️ Register Now">✍️ سجلي الآن</a>
                 </div>
 
-                <div class="girly-card price-card">
-                    <span class="stage-pill">🎀 مرحلة التأهيل</span>
-                    <h3>الثانوي</h3>
-                    <div class="amount">8,000 <span>ريال</span></div>
+                <div class="info-card price-card">
+                    <span class="stage-tag" data-ar="👑 مرحلة التأهيل" data-en="👑 High School">👑 مرحلة التأهيل</span>
+                    <h3 data-ar="الثانوية" data-en="High School">الثانوية</h3>
+                    <div class="amount">4,500 <span data-ar="ريال" data-en="SAR">ريال</span></div>
                     <ul class="perk-list">
-                        <li>إعداد أكاديمي متكامل للمسارات</li>
-                        <li>تأهيل وتدريب للقدرات والتحصيلي</li>
-                        <li>توجيه أكاديمي للمستقبل الجامعي</li>
+                        <li data-ar="🎯 إعداد أكاديمي للمسارات" data-en="🎯 Academic track preparation">🎯 إعداد أكاديمي للمسارات</li>
+                        <li data-ar="🏛️ تأهيل وتوجيه للمستقبل الجامعي" data-en="🏛️ University readiness & guidance">🏛️ تأهيل وتوجيه للمستقبل الجامعي</li>
                     </ul>
-                    <a href="#contact" class="btn btn-rose">سجلي الآن ✨</a>
+                    <a href="#contact" class="btn btn-mauve full-btn" data-ar="✍️ سجلي الآن" data-en="✍️ Register Now">✍️ سجلي الآن</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="location" class="page-section pink-tint-section">
-        <div class="section-flowers" aria-hidden="true">
-            <span class="flower pos-1">🌸</span>
-            <span class="flower pos-2">💮</span>
-            <span class="flower pos-3">🌷</span>
-            <span class="flower pos-4">🌺</span>
-        </div>
+    <section id="location" class="page-section section-soft">
         <div class="sec-inner">
-            <span class="sec-kicker">📍 نسعد بزيارتكم 🌸</span>
-            <h2>موقع المدرسة</h2>
+            <span class="sec-kicker" data-ar="🤍 نسعد بزيارتكم" data-en="🤍 We Welcome You">🤍 نسعد بزيارتكم</span>
+            <h2 data-ar="📍 موقع المدرسة" data-en="📍 School Location">📍 موقع المدرسة</h2>
             <div class="single-center-card">
-                <div class="girly-card location-box">
-                    <div class="card-icon">🏫</div>
-                    <h3>العنوان التفصيلي</h3>
-                    <p>الطائف - الحوية - طريق المطار - حي الجوهرة - قبل هاف مليون</p>
+                <div class="info-card">
+                    <div class="card-icon">🗺️</div>
+                    <h3 data-ar="العنوان" data-en="Address">العنوان</h3>
+                    <p data-ar="الطائف - الحوية - طريق المطار - حي الجوهرة - قبل هاف مليون" data-en="Taif - Al-Hawiyah - Airport Road - Al-Jawharah - Before Half Million">الطائف - الحوية - طريق المطار - حي الجوهرة - قبل هاف مليون</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="page-section white-section">
-        <div class="section-flowers" aria-hidden="true">
-            <span class="flower pos-1">🌷</span>
-            <span class="flower pos-2">🌺</span>
-            <span class="flower pos-3">💮</span>
-            <span class="flower pos-4">🌸</span>
-        </div>
+    <section id="contact" class="page-section section-base">
         <div class="sec-inner">
-            <span class="sec-kicker">✨ القبول والتسجيل مفتوح 🎀</span>
-            <h2>التواصل</h2>
-            <div class="single-center-card">
-                <div class="girly-card contact-box">
-                    <div class="card-icon">📞</div>
-                    <h3>أرقام التواصل والتسجيل</h3>
+            <span class="sec-kicker" data-ar="📌 التسجيل من الآن ونتائج القبول الترم الثاني" data-en="📌 Open Now • Term Two Results">📌 التسجيل من الآن ونتائج القبول الترم الثاني</span>
+            <h2 data-ar="📞 التواصل وحساباتنا" data-en="📞 Contact & Social Media">📞 التواصل وحساباتنا</h2>
+            <div class="contact-split">
+                <div class="info-card">
+                    <div class="card-icon">☎️</div>
+                    <h3 data-ar="أرقام التواصل والتسجيل" data-en="Contact Numbers">أرقام التواصل والتسجيل</h3>
                     <div class="phones-box">
-                        <a href="tel:0590111211" dir="ltr">0590111211</a>
-                        <a href="tel:0559440536" dir="ltr">0559440536</a>
+                        <a href="tel:0590111211" dir="ltr">📞 0590111211</a>
+                        <a href="tel:0559440536" dir="ltr">📞 0559440536</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">✉️</div>
+                    <h3 data-ar="البريد الإلكتروني ومنصات التواصل" data-en="Email & Social Platforms">البريد الإلكتروني ومنصات التواصل</h3>
+                    <div class="social-links-grid">
+                        <a href="mailto:Alalm.taj2@gmail.com" class="social-link email-link" dir="ltr">
+                            <span class="link-icon">📧</span>
+                            <span>Alalm.taj2@gmail.com</span>
+                        </a>
+                        <a href="https://snapchat.com/t/vEbHuJq3" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">👻</span>
+                            <span data-ar="سناب شات" data-en="Snapchat">سناب شات</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@alalm_taj?_r=1&_t=ZS-9CFbEo5IOoO" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">🎵</span>
+                            <span data-ar="تيك توك" data-en="TikTok">تيك توك</span>
+                        </a>
+                        <a href="https://x.com/alalm_taj?s=11" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">𝕏</span>
+                            <span data-ar="إكس (تويتر)" data-en="X (Twitter)">إكس (تويتر)</span>
+                        </a>
+                        <a href="https://www.instagram.com/alalm_taj?jplx=MWJsZWdnZmJhc3Z6bA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">📸</span>
+                            <span data-ar="إنستقرام" data-en="Instagram">إنستقرام</span>
+                        </a>
+                        <a href="https://youtube.com/@alalm_taj?si=LwCWxKvYQHfYJvE7" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">▶️</span>
+                            <span data-ar="يوتيوب" data-en="YouTube">يوتيوب</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2-b497ab456?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span class="link-icon">💼</span>
+                            <span data-ar="لينكد إن" data-en="LinkedIn">لينكد إن</span>
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="girly-footer">
-        <p>جميع الحقوق محفوظة © مدرسة العلم تاج التميز 👑 ابدأ مستقبلك معنا بكل تميز</p>
+    <footer class="site-footer">
+        <p data-ar="🌸 جميع الحقوق محفوظة © مدرسة العلم تاج التميز • ابدأ مستقبلك معنا بكل تميز" data-en="🌸 All Rights Reserved © Al-Ilm Crown of Excellence School">🌸 جميع الحقوق محفوظة © مدرسة العلم تاج التميز • ابدأ مستقبلك معنا بكل تميز</p>
     </footer>
 
+    <script src="main.js"></script>
 </body>
 </html>
